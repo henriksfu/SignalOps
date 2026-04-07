@@ -1,0 +1,11 @@
+node_modules
+.pnpm-store
+.env
+.env.local
+.env.*.local
+.next
+dist
+coverage
+.turbo
+.DS_Store
+prisma/dev.db
